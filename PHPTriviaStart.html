@@ -1,0 +1,257 @@
+<!DOCTYPE html >
+<head>
+<title>PHP TRIVIA</title>
+<style type="text/css">
+<!--
+.Estilo1 {
+	font-size: 36px;
+	font-weight: bold;
+}
+-->
+</style>
+</head>
+
+<body style="background-color:#E0C9DF">
+<form style="background-color:#E0C9DF" name="form1" method="post" action="">
+  <p>&nbsp;</p>
+  <table width="1243" border="0" align="center">
+    <tr style="background-color:#F7F6CF">
+      <td width="109">&nbsp;</td>
+      <td width="1003">&nbsp;</td>
+      <td width="109">&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F7F6CF">
+      <td>&nbsp;</td>
+      <td><div align="center" class="Estilo1">WELCOME PHP TRIVIA GAME </div></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F7F6CF">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F7F6CF">
+      <td>&nbsp;</td>
+      <td><div align="center">PLAYER: 
+      </div>
+        <label>
+        <div align="center">
+          <input type="text" name="name" id="name" >
+        </div>
+      </label></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F7F6CF">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F7F6CF">
+      <td>&nbsp;</td>
+      <td><p>1.Open source Movement is a collaboration of some of the finest minds in computer programming. </p>
+     <p>
+        <label>
+        <input name="radiobutton1" type="radio" value="True" id="Q1Option1">
+        </label>
+      True</p>
+      <p>
+        <label>
+          <input name="radiobutton1" type="radio" value="False" id="Q1Option2">
+          </label>
+     False</p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#B6D8F2">
+      <td>&nbsp;</td>
+      <td><p>2. PHP is a ______ language.</p>
+      <p>
+        <label>
+        <input name="radiobutton2" type="radio" value="Programming" id="Q2Option1">
+        </label>
+      Programming</p>
+      <p>
+        <label>
+          <input name="radiobutton2" type="radio" value="Scripting" id="Q2Option2">
+          </label>
+      Scripting</p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#B6D8F2">
+      <td>&nbsp;</td>
+      <td><p>3. _____ was coined in 1998 after Netscape decided to publish the source code for its popular Navigator browser. </p>
+      <p>
+        <label>
+        <input name="radiobutton3" type="radio" value="PHP" id="Q3Option1">
+        </label>
+      PHP</p>
+      <p>
+        <label>
+          <input name="radiobutton3" type="radio" value="OpenSource" id="Q3Option2">
+          </label>
+      Open source </p>
+      <p>
+          <label>
+          <input name="radiobutton3" type="radio" value="HTML" id="Q3Option3">
+          </label>
+      HTML</p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F4CFDF">
+      <td>&nbsp;</td>
+      <td><p>4. Which of the following is the correct way to declare a variable?</p>
+      <p>
+        <label>
+        <input name="radiobutton4" type="radio" value="Q4Option1" id="Q4Option1">
+        </label>
+        $aVariable;      </p>
+      <p>
+        <label>
+          <input name="radiobutton4" type="radio" value="Q4Option2" id="Q4Option2">
+          </label>
+      $a_Variable = 9; </p>
+      <p>
+        <label>
+          <input name="radiobutton4" type="radio" value="Q4Option3" id="Q4Option3">
+          </label>
+      Variable = 9; </p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F4CFDF">
+      <td>&nbsp;</td>
+      <td><p>5. <em>Which is not a basic statement to output text</em>&nbsp;with PHP?</p>
+      <p>
+        <label>
+        <input name="radiobutton5" type="radio" value="print" id="Q5Option1">
+        </label>
+      print</p>
+      <p>
+        <label>
+          <input name="radiobutton5" type="radio" value="echo" id="Q5Option2">
+          </label>
+        echo      </p>
+      <p>
+        <label>
+          <input name="radiobutton5" type="radio" value="result" id="Q4Option3">
+          </label>
+      result</p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F4CFDF">
+      <td>&nbsp;</td>
+      <td><p>6.All variables in PHP start with a <strong><u>$</u></strong>&nbsp;sign symbol.</p>
+      <p>
+        <label>
+        <input name="radiobutton6" type="radio" value="True" id="Q6Option1">
+        </label>
+      True</p>
+      <p>
+        <label>
+          <input name="radiobutton6" type="radio" value="False" id="Q6Option2">
+          </label>
+      False</p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#5784BA">
+      <td>&nbsp;</td>
+      <td><p>7. The concatenation operator ____ is used to put two string values together.</p>
+      <p>
+        <label>
+        <input name="radiobutton7" type="radio" value="Q7Option1" id="Q7Option1">
+        </label>
+      $</p>
+      <p>
+        <label>
+          <input name="radiobutton7" type="radio" value="Q7Option2" id="Q7Option2">
+          </label>
+        <strong>
+        . </strong></p>
+      <p>
+        <label>
+          <input name="radiobutton7" type="radio" value="Q7Option3" id="Q7Option3">
+          </label>
+      //</p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#5784BA">
+      <td>&nbsp;</td>
+      <td><p>8.Information sent from a form with the _____ method is invisible to others and has no limits on the amount of information to send. </p>
+      <p>
+        <label>
+        <input name="radiobutton8" type="radio" value="session" id="Q8Option1">
+        </label>
+        SESSION      </p>
+      <p>
+        <label>
+          <input name="radiobutton8" type="radio" value="get" id="Q8Option2">
+          </label>
+        GET</p>
+      <p>
+        <label>
+          <input name="radiobutton8" type="radio" value="post" id="Q8Option3">
+          </label>
+      POST</p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#5784BA">
+      <td>&nbsp;</td>
+      <td><p>9. A PHP session variable is used to store information about, or change settings for a user session.</p>
+      <p>
+        <label>
+        <input name="radiobutton9" type="radio" value="True" id="Q9Option1">
+        </label>
+        True</p>
+      <p>
+        <label>
+          <input name="radiobutton9" type="radio" value="False" id="Q9Option2">
+          </label>
+      False</p>
+      <p>&nbsp; </p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#9ACBEB">
+      <td>&nbsp;</td>
+      <td><p>10. A ______ is a small file that the server embeds on the user's computer.</p>
+      <p>
+        <label>
+        <input name="radiobutton10" type="radio" value="cookie" id="Q10Option1">
+        </label>
+        Cookie      </p>
+      <p>
+        <label>
+          <input name="radiobutton10" type="radio" value="get" id="Q10Option2">
+          </label>
+      Get</p></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#9ACBEB">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#9ACBEB">
+      <td >&nbsp;</td>
+      <td><label>
+        <div align="center">
+          <label>
+          <input name="Submit" type="submit" value="SUBMIT" formaction="PHPTriviaScore.php">
+            <input name="Restablecer" type="reset" value="RESTART">
+          </label>
+        </div>
+        </label></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#9ACBEB">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+  </table>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p align="center"> c 2022 | Bajarias | BSIT 3 </p>
+</form>
+</body>
+</html>

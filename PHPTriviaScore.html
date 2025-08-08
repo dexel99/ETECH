@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>PHP TRIVIA</title>
+<style type="text/css">
+<!--
+.Estilo1 {
+	font-size: 36px;
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-weight: bold;
+}
+-->
+</style>
+</head>
+
+<body  style="background-color:#E0C9DF">
+
+  <form  style="background-color:#E0C9DF" id="form1" name="form1" method="post" action="">
+   <p>&nbsp;</p>
+   <p>&nbsp;</p>
+   <p>&nbsp;</p>
+   <p>&nbsp;</p>
+  <table width="1157" border="0" align="center">
+    <tr style="background-color:#F7F6CF">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F7F6CF">
+      <td>&nbsp;</td>
+      <td><div align="center" class="Estilo1">PHP TRIVIA GAME </div></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F7F6CF">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#B6D8F2">
+      <td>&nbsp;</td>
+      <td><div align="center">PLAYER
+      </div>        <label>
+        <div align="center">
+          <b> <font size = "30"><?php echo $_POST["name"] ;?> </b></font>
+        </div>
+      </label></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F4CFDF">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F4CFDF">
+      <td>&nbsp;</td>
+      <td><div align="center">your score is : </div>
+	  <div align="center">
+	  <?php
+            
+            $Q1answer1 = $_POST['radiobutton1'];
+            $Q2answer2 = $_POST['radiobutton2'];
+            $Q3answer3 = $_POST['radiobutton3'];
+            $Q4answer4 = $_POST['radiobutton4'];
+            $Q5answer5 = $_POST['radiobutton5'];
+			$Q6answer6 = $_POST['radiobutton6'];
+			$Q7answer7 = $_POST['radiobutton7'];
+			$Q8answer8 = $_POST['radiobutton8'];
+			$Q9answer9 = $_POST['radiobutton9'];
+			$Q10answer10 = $_POST['radiobutton10'];
+        
+            $CorrectAnswers = 0;
+            
+            if ($Q1answer1 == "True") { $CorrectAnswers++; }
+            if ($Q2answer2 == "Scripting") { $CorrectAnswers++; }
+            if ($Q3answer3 == "OpenSource") { $CorrectAnswers++; }
+            if ($Q4answer4 == "Q4Option2") { $CorrectAnswers++; }
+            if ($Q5answer5 == "result") { $CorrectAnswers++; }
+			if ($Q6answer6 == "True") { $CorrectAnswers++; }
+			if ($Q7answer7 == "Q7Option2") { $CorrectAnswers++; }
+			if ($Q8answer8 == "post") { $CorrectAnswers++; }
+			if ($Q9answer9 == "True") { $CorrectAnswers++; }
+			if ($Q10answer10 == "cookie") { $CorrectAnswers++; }
+			
+			
+   
+			echo "<div id='results' font size='50'>$CorrectAnswers / 10 correct</div>";
+			
+           ?> 
+		   </div>
+       </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#F4CFDF">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#5784BA">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#5784BA">
+      <td>&nbsp;</td>
+      <td><label>
+        <div align="center">
+		<?php
+		$CorrectAnswers;
+          if ($CorrectAnswers == 10){
+			echo "Perfect";}
+			else if ($CorrectAnswers >= 5){
+			echo "Good Job"; }
+			else if ($CorrectAnswers <= 5){
+			echo "Study Hard";}
+			?>
+        </div>
+      </label></td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#9ACBEB">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#9ACBEB">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#9ACBEB">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr style="background-color:#9ACBEB">
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+  </table>
+   <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+  <p>&nbsp;</p>
+ 
+            
+       
+</form>
+</body>
+</html>
